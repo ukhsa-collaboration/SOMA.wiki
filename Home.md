@@ -1,6 +1,6 @@
 
 
-<img src="https://github.com/ukhsa-collaboration/LOMA/blob/main/docs/images/loma_logo.png" width=40% height=40%>
+<img src="https://github.com/ukhsa-collaboration/SOMA/blob/main/docs/images/soma_logo.png" width=40% height=40%>
 
 ---
 
